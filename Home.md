@@ -1,4 +1,9 @@
 # Installation
+1. Install `xvfb`: `sudo apt-get install xvfb`
+
+1. Download [chromedriver](https://sites.google.com/a/chromium.org/chromedriver/getting-started) and install it in a `$PATH` directory
+
+1. Install python packages
 ```
 sudo pip install xvfbwrapper
 sudo pip install selenium
