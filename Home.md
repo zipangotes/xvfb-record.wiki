@@ -9,6 +9,16 @@ sudo pip install xvfbwrapper
 sudo pip install selenium
 ```
 
+# How To Run
+
+```
+python login.py -s netflix -u username -p password -i 1337
+
+-s or --site : Currently accepts netflix and hulu
+-u or --username : Username to use
+-p or --password : Password to use
+-i or --video_id : Video ID to load
+```
 
 ```
 Xvfb :100 -screen 0 800x600x24 &
