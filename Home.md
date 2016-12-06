@@ -1,3 +1,10 @@
+# Installation
+```
+sudo pip install xvfbwrapper
+sudo pip install selenium
+```
+
+
 ```
 Xvfb :100 -screen 0 800x600x24 &
 DISPLAY=:100 firefox bing.it
