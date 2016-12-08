@@ -28,3 +28,10 @@ nc localhost 1234 | ffplay -
 
 ffmpeg -f x11grab -s 800x600 -r 30 -i :100 -an -q 10 -f mjpegudp://localhost:1234
 ```
+```
+ffmpeg -f x11grab -s 800x600 -r 30 -i :210 -an -q 10 -f mjpeg - |ffplay -
+test.py
+```
+```
+login.py 
+```
