@@ -35,4 +35,7 @@ test.py
 ```
 login.py 
 ```
+```
+/usr/bin/ffmpeg         -f x11grab -s 1280x720 -i :1 -r 10 -f lavfi -i anullsrc -deinterlace         -vcodec libx264 -preset veryfast -maxrate 1984k -bufsize 3968k -s 1280x720         -vf "format=yuv420p" -g 20 -strict -2 -c:a aac -b:a 128k -ar 44100         -f flv rtmp://live.twitch.tv/app/live_141141526_JDoBmm2FeofwQpmfNUZ53ZE9HHeggG
 
+```
